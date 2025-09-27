@@ -149,4 +149,4 @@ This project is open-source under the [MIT License](LICENSE).
 
 ---
 
-## 👨‍⚕️ Created with ❤️ by Adarsh Paswan
+## 👨‍⚕️ Created with ❤️ by Prashant Singh
